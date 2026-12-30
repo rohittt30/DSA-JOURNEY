@@ -49,6 +49,7 @@ THIS IS THE REPOSITORY FOR THE GRIND OF THE DSA IN MY FOUR YEARS
 | [0009-palindrome-number](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0263-ugly-number) |
@@ -65,6 +66,7 @@ THIS IS THE REPOSITORY FOR THE GRIND OF THE DSA IN MY FOUR YEARS
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0054-spiral-matrix) |
+| [0067-add-binary](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0067-add-binary) |
 | [0867-transpose-matrix](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0867-transpose-matrix) |
 ## Divide and Conquer
 |  |
@@ -73,6 +75,7 @@ THIS IS THE REPOSITORY FOR THE GRIND OF THE DSA IN MY FOUR YEARS
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0067-add-binary) |
 | [0191-number-of-1-bits](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0268-missing-number) |
 ## Ternary Search
@@ -83,4 +86,8 @@ THIS IS THE REPOSITORY FOR THE GRIND OF THE DSA IN MY FOUR YEARS
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0069-sqrtx) |
+## String
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
