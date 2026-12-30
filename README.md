@@ -15,6 +15,7 @@ THIS IS THE REPOSITORY FOR THE GRIND OF THE DSA IN MY FOUR YEARS
 | [0349-intersection-of-two-arrays](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0349-intersection-of-two-arrays) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0867-transpose-matrix) |
+| [0989-add-to-array-form-of-integer](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0989-add-to-array-form-of-integer) |
 | [1572-matrix-diagonal-sum](https://github.com/rohittt30/DSA-JOURNEY/tree/master/1572-matrix-diagonal-sum) |
 ## Hash Table
 |  |
@@ -50,6 +51,7 @@ THIS IS THE REPOSITORY FOR THE GRIND OF THE DSA IN MY FOUR YEARS
 | [0189-rotate-array](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0268-missing-number) |
+| [0989-add-to-array-form-of-integer](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0989-add-to-array-form-of-integer) |
 ## Matrix
 |  |
 | ------- |
