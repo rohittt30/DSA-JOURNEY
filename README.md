@@ -11,6 +11,7 @@ THIS IS THE REPOSITORY FOR THE GRIND OF THE DSA IN MY FOUR YEARS
 | [0048-rotate-image](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0066-plus-one) |
+| [0136-single-number](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0349-intersection-of-two-arrays) |
@@ -76,6 +77,7 @@ THIS IS THE REPOSITORY FOR THE GRIND OF THE DSA IN MY FOUR YEARS
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0067-add-binary) |
+| [0136-single-number](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/rohittt30/DSA-JOURNEY/tree/master/0268-missing-number) |
 ## Ternary Search
